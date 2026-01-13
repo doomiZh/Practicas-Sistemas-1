@@ -1,1 +1,2 @@
 Día 1: He aprendido a instalar Git
+Esto es muy útil para no perder trabajos
